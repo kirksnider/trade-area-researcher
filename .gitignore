@@ -1,0 +1,13 @@
+# Your actual research. Directory and map exports are typically licensed for time-bounded
+# operational use, not redistribution, and your working lists contain real businesses and your own
+# field notes. Keep all of it out of a public repo.
+data/
+exports/
+*.csv
+*.json
+*.local.md
+notes.md
+
+.DS_Store
+__pycache__/
+.venv/
